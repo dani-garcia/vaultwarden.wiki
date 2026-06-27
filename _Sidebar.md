@@ -14,6 +14,7 @@
 1. [[Using Docker Compose|Using-Docker-Compose]]
 1. [[Using Podman|Using-Podman]]
 1. [[Updating the vaultwarden image|Updating-the-vaultwarden-image]]
+1. [[Kubernetes deployment|Kubernetes deployment]]
 
 ## Reverse Proxy
 1. [[Proxy examples|Proxy-examples]]
