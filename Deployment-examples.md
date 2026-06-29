@@ -145,6 +145,12 @@ This section presents different options to host Vaultwarden **in the cloud** or 
 
   Deploy Vaultwarden in Amazon EKS using Terraform and Infrastructure-as-Code.
 
+### Zenith Hosting
+[![Deploy with Zenith](https://cdn.zenith.hosting/buttons/deploy-with-zenith.svg)](https://zenith.hosting/host/vaultwarden?ref=gh)
+
+Deploy Vaultwarden on Zenith with one click. 
+
+
 ### Sealos
 
 [![Deploy on Sealos](https://sealos.io/Deploy-on-Sealos.svg)](https://template.sealos.io/deploy?templateName=vaultwarden)
