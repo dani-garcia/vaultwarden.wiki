@@ -1,5 +1,8 @@
 This page is an index of standalone deployment examples. If adding a new example, please create a new category if appropriate, and keep things organized in general.
 
+> [!WARNING]
+> The examples on this page are contributed by the community. They are not actively audited or supported by the Vaultwarden maintainers. Review and use them at your own risk.
+
 ## Self-hosted
 This section documents different options to host Vaultwarden on your **own hardware** or any infrastructure that is primarily **managed by yourself**.
 
