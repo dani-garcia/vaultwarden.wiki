@@ -160,6 +160,12 @@ Deploy Vaultwarden on Zenith with one click.
 
 Installs vaultwarden on Sealos using all free addons. Takes about 1 minutes to install. Gracefully handle high concurrency and offer dynamic scalability.
 
+### Hostim.dev
+
+[![Deploy on Hostim](https://hostim.dev/img/deploy-button.svg)](https://console.hostim.dev/dashboard?preview=1&modal=1&template=vaultwarden)
+
+One-click template with managed PostgreSQL, a persistent `/data` volume and automatic HTTPS. Guide: https://hostim.dev/docs/templates/vaultwarden/
+
 ### Google Cloud
 
 * https://github.com/dadatuputi/bitwarden_gcloud
