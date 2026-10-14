@@ -166,6 +166,12 @@ Installs vaultwarden on Sealos using all free addons. Takes about 1 minutes to i
 
 One-click template with managed PostgreSQL, a persistent `/data` volume and automatic HTTPS. Guide: https://hostim.dev/docs/templates/vaultwarden/
 
+### Pethost
+
+[![Deploy on Pethost](https://pethost.dev/button.svg)](https://console.pethost.dev/?template=vaultwarden)
+
+One-click template with the official image, a persistent `/data` volume, automatic HTTPS and nightly backups.
+
 ### Google Cloud
 
 * https://github.com/dadatuputi/bitwarden_gcloud
