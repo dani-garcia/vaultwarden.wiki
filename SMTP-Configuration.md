@@ -38,6 +38,7 @@ Here are a few services with a free tier that supports most use cases:
 * [SMTP2GO](https://www.smtp2go.com/) (1000 emails per month)
 * [Ahasend](https://ahasend.com/) (1000 emails per month)
 * [Resend](https://resend.com/) (100 emails per day)
+* [Pharos](https://pharos.email/) (100 emails per day)
 
 ## Here some sane defaults for well known services
 
