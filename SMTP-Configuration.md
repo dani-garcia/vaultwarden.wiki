@@ -147,9 +147,9 @@ Full SSL:
 ```
 
 ### Stalwart
-Port and Security will depend on your Stalwart configured listeners.
-The username will be what Stalwart shows as a username. May or may not have the "@example.tld"
-Ensure the user you're logging in as has send-permissions to the SEND_FROM.
+Port and Security will depend on your Stalwart configured listeners.<br>
+The username will be what Stalwart shows as a username. May or may not have the "@example.tld".<br>
+Ensure the user you're logging in as has send-permissions to the SEND_FROM.<br>
 ```ini
 SMTP_HOST=smtp.example.tld
 SMTP_FROM=vaulty@example.tld
