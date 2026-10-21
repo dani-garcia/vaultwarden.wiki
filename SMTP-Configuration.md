@@ -146,6 +146,19 @@ Full SSL:
   SMTP_FROM=user@domain.tld
 ```
 
+### Stalwart
+Port and Security will depend on your Stalwart configured listeners.
+The username will be what Stalwart shows as a username. May or may not have the "@example.tld"
+Ensure the user you're logging in as has send-permissions to the SEND_FROM.
+```ini
+SMTP_HOST=smtp.example.tld
+SMTP_FROM=vaulty@example.tld
+SMTP_PORT=587 #check configured listeners in stalwart
+SMTP_SECURITY=starttls
+SMTP_USERNAME=<username>
+SMTP_AUTH_MECHANISM=Xoauth2
+SMTP_PASSWORD=<the-api-key>
+```
 ## Passwords with special characters
 
 If you want to use some special characters within your password, it could be that you need to escape some of these characters to not confuse the environment variable parsers.<br>
