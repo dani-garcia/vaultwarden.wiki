@@ -172,6 +172,12 @@ One-click template with managed PostgreSQL, a persistent `/data` volume and auto
 
 One-click template with the official image, a persistent `/data` volume, automatic HTTPS and nightly backups.
 
+### podway
+
+[![Deploy on podway](https://podway.io/img/deploy-on-podway.svg)](https://podway.io/start?app=vaultwarden&ref=docs-vaultwarden)
+
+Managed hosting with an AI admin you steer from your Claude plan. First app free, pods from $4/month.
+
 ### Google Cloud
 
 * https://github.com/dadatuputi/bitwarden_gcloud
