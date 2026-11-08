@@ -178,6 +178,12 @@ One-click template with the official image, a persistent `/data` volume, automat
 
 Managed hosting with an AI admin you steer from your Claude plan. First app free, pods from $4/month.
 
+### Simafri
+
+* https://www.simafri.com/en/guides/self-host-vaultwarden/
+
+  Step-by-step guide to run Vaultwarden with Docker Compose on a managed VPS: reverse proxy with HTTPS and WebSocket, closed signups, admin token, SMTP, backups and updates. Simafri runs the server (system and security updates, 24/7 monitoring, encrypted nightly backups kept off the machine); Vaultwarden, its settings and its data stay yours.
+
 ### Google Cloud
 
 * https://github.com/dadatuputi/bitwarden_gcloud
