@@ -15,7 +15,7 @@ When this environment variable is set, log messages will be logged to both stdou
 
 ## Logging to Syslog
 
-You can use Syslog with the `USE_SYSLOG` environment variable while else setting `EXTENDED_LOGGING=true`:
+You can use Syslog with the `USE_SYSLOG` environment variable while also setting `EXTENDED_LOGGING=true`:
 
 ```sh
 docker run -d --name vaultwarden \
