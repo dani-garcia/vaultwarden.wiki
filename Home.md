@@ -47,6 +47,8 @@ Vaultwarden implements the Bitwarden APIs required for most functionality, inclu
   * [Remove card item type](https://bitwarden.com/help/policies/#remove-card-item-type)
   * [Default URI match detection](https://bitwarden.com/help/policies/#default-uri-match-detection)
   * [Remove Unlock with PIN](https://bitwarden.com/help/policies/#remove-unlock-with-pin)
+  * [Enable Fill Assist](https://bitwarden.com/help/policies/#enable-fill-assist)
+  * [Vault banner](https://bitwarden.com/help/policies/#vault-banner)
 
 ## Missing features
 
