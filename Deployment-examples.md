@@ -178,6 +178,12 @@ One-click template with the official image, a persistent `/data` volume, automat
 
 Managed hosting with an AI admin you steer from your Claude plan. First app free, pods from $4/month.
 
+### PikaPods
+
+[![Run on PikaPods](https://www.pikapods.com/static/run-button.svg)](https://www.pikapods.com/apps/vaultwarden)
+
+Managed Vaultwarden hosting with tested automatic updates and free SSL on your own domain. EU and US locations, hourly billing from $1.80/month with $5 free credit to start.
+
 ### Simafri
 
 * https://www.simafri.com/en/guides/self-host-vaultwarden/
