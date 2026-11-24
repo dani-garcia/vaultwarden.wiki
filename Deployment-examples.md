@@ -190,6 +190,12 @@ Managed Vaultwarden hosting with tested automatic updates and free SSL on your o
 
   Step-by-step guide to run Vaultwarden with Docker Compose on a managed VPS: reverse proxy with HTTPS and WebSocket, closed signups, admin token, SMTP, backups and updates. Simafri runs the server (system and security updates, 24/7 monitoring, encrypted nightly backups kept off the machine); Vaultwarden, its settings and its data stay yours.
 
+### Selfhost.dev
+
+[![Deploy on Selfhost.dev](https://selfhost.dev/logos/deploy-on-selfhost.svg)](https://selfhost.dev/deploy/vaultwarden/?utm_source=vaultwarden&utm_medium=wiki&utm_campaign=oss_partnerships)
+
+One-click template with the official `vaultwarden/server` image pinned to a release, sign-ups closed from the first boot, the admin token set at deploy and HTTPS from the start. The vault is kept in SQLite on the server's disk. The admin token is stored as an Argon2 hash. Daily server backups can be switched on in the console. When a newer release is pinned, the console shows the update and applies it in one click.
+
 ### Google Cloud
 
 * https://github.com/dadatuputi/bitwarden_gcloud
