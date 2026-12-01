@@ -14,6 +14,8 @@ Vaultwarden implements the Bitwarden APIs required for most functionality, inclu
 * Personal vault support
 * [Organization](https://bitwarden.com/help/getting-started-organizations/) vault support
 * [Groups](https://bitwarden.com/help/about-groups/) (setting an [environment variable](https://github.com/dani-garcia/vaultwarden/blob/bb2412d0339e1da5dee99fc566a2b2aab5d2808c/.env.template#L409-L414) is required in order to enable it)
+* [Custom roles](https://bitwarden.com/help/user-types-access-control/#custom-roles) (setting an [environment variable](https://github.com/dani-garcia/vaultwarden/blob/main/.env.template#L516-L523) is required in order to enable it)
+* [Login with Passkeys](https://bitwarden.com/help/login-with-passkeys/) (currently supported in the web vault and Chromium-based browser extensions)
 * [Event Logs](https://bitwarden.com/help/event-logs/) ([this must be enabled](https://github.com/dani-garcia/vaultwarden/blob/0c6817cb4e24964deaf765fd676da6c49e47d099/.env.template#L275-L278) as well)
 * [Password sharing](https://bitwarden.com/help/sharing/) and [access control](https://bitwarden.com/help/user-types-access-control/)
 * [Collections](https://bitwarden.com/help/about-collections/)
@@ -60,12 +62,10 @@ Features that may be added as time permits (contributions are always welcome):
 
 * [Bitwarden Public API](https://bitwarden.com/help/public-api/) / [Organization API key](https://bitwarden.com/help/public-api/#authentication)
   This feature is partially added, but only to support the Bitwarden Directory Connector.
-* [Login with Passkeys](https://bitwarden.com/help/login-with-passkeys/), cf. [#5929](https://github.com/dani-garcia/vaultwarden/pull/5929)
 * [New Device Login Protection](https://bitwarden.com/help/new-device-verification/)
 
 Features that probably won't be added unless contributed:
 
-* [Custom roles](https://bitwarden.com/help/user-types-access-control/#custom-role)
 * Certain enterprise policies ([UI not open source](https://github.com/bitwarden/clients/tree/main/bitwarden_license/bit-web/src/app/admin-console/policies), would probably need to be configured via admin page):
   * [Require single sign-on authentication](https://bitwarden.com/help/policies/#require-single-sign-on-authentication)
   * [Vault timeout](https://bitwarden.com/help/policies/#vault-timeout)
