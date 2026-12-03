@@ -17,6 +17,10 @@
 
 Available in the [official repositories](https://archlinux.org/packages/extra/x86_64/vaultwarden/), along with the [web vault](https://archlinux.org/packages/extra/any/vaultwarden-web/).
 
+## Bootc
+
+A bootable [operating system image](https://github.com/kheepercom/bootc/tree/main/vaultwarden) built on a minimal Fedora server for VMs and bare metal servers.
+
 ## Debian
 
 A docker based toolchain can be used to build debian packages: https://github.com/greizgh/vaultwarden-debian
