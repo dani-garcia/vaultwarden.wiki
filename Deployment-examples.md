@@ -196,6 +196,10 @@ Managed Vaultwarden hosting with tested automatic updates and free SSL on your o
 
 One-click template with the official `vaultwarden/server` image pinned to a release, sign-ups closed from the first boot, the admin token set at deploy and HTTPS from the start. The vault is kept in SQLite on the server's disk. The admin token is stored as an Argon2 hash. Daily server backups can be switched on in the console. When a newer release is pinned, the console shows the update and applies it in one click.
 
+### Weeny Cloud
+
+One-click deployment of the official `vaultwarden/server` image on a VM with private HTTPS and persistent storage. Weeny Cloud maintains the template and the [setup guide](https://weeny.cloud/recipes/vaultwarden).
+
 ### Google Cloud
 
 * https://github.com/dadatuputi/bitwarden_gcloud
