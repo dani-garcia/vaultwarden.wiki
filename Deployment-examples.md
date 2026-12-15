@@ -204,7 +204,14 @@ One-click deployment of the official `vaultwarden/server` image on a VM with pri
 
 [![Deploy on Control Plane](https://docs.controlplane.com/images/deploy-on-controlplane.svg)](https://docs.controlplane.com/template-catalog/templates/vaultwarden?utm_source=vaultwarden-wiki&utm_medium=docs&utm_campaign=upstream-vaultwarden)
 
-A Helm template from the Control Plane catalog, installed from the console or with `cpln helm install`. It runs the official `vaultwarden/server` image as a single replica and keeps the SQLite database, attachments and sends on a persistent `/data` volume with daily snapshots, serving the web vault over HTTPS on a `*.cpln.app` address or a domain of your own. Sign-ups start closed: you store the Argon2 hash of an admin token in a secret before installing, then invite the first users from `/admin`. SMTP is optional. Control Plane maintains the [chart](https://github.com/controlplane-com/templates/tree/main/vaultwarden).
+Run Vaultwarden on [Control Plane](https://controlplane.com/) from its template catalog, in the AWS, GCP or Azure region you choose, with no servers, certificates or backups to manage:
+
+- **Locked down by default:** sign-ups start closed, and the admin token's Argon2 hash comes from a Control Plane secret, never your install command.
+- **HTTPS** on a `*.cpln.app` address or your own domain.
+- **Daily snapshots** of the volume that holds the vault, attachments and sends.
+- **Logs and metrics in the console** with nothing to set up, and [usage-based pricing](https://controlplane.com/pricing) with no contracts or minimums.
+
+The official `vaultwarden/server` image, as a single replica. Control Plane maintains the open-source [Helm chart](https://github.com/controlplane-com/templates/tree/main/vaultwarden).
 
 ### Google Cloud
 
