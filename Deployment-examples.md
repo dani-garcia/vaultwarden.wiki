@@ -213,6 +213,12 @@ Run Vaultwarden on [Control Plane](https://controlplane.com/) from its template 
 
 The official `vaultwarden/server` image, as a single replica. Control Plane maintains the open-source [Helm chart](https://github.com/controlplane-com/templates/tree/main/vaultwarden).
 
+### PlayNHost
+
+[Vaultwarden hosting on PlayNHost](https://playnhost.com/apps/vaultwarden/)
+
+Managed hosting. PlayNHost installs Vaultwarden for you on its own server, with HTTPS, nightly backups and one-click updates. Plans from US$2.99 a month (Starter: 512 MB memory, 2 GB storage). Disclosure: this entry is written by PlayNHost.
+
 ### Google Cloud
 
 * https://github.com/dadatuputi/bitwarden_gcloud
