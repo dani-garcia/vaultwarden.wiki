@@ -148,6 +148,11 @@ This section presents different options to host Vaultwarden **in the cloud** or 
 
   Deploy Vaultwarden in Amazon EKS using Terraform and Infrastructure-as-Code.
 
+### Railway
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/xNfnyW)
+
+One-click deploy of the official image, with a persistent `/data` volume, HTTPS and a generated admin token.
+
 ### Zenith Hosting
 [![Deploy with Zenith](https://cdn.zenith.hosting/buttons/deploy-with-zenith.svg)](https://zenith.hosting/host/vaultwarden?ref=gh)
 
